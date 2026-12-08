@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eco-water-quality-monitor"
+version = "0.1.0"
+description = "A range-checker for supplied water-quality sensor readings."
+requires-python = ">=3.11"
+
+[project.optional-dependencies]
+dev = ["ruff>=0.11"]
+
+[project.scripts]
+eco-water-quality-monitor = "eco_water_quality_monitor.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
