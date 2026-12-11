@@ -1,42 +1,55 @@
+<div align="center">
+
 # eco-water-quality-monitor
 
-A range-checker for supplied water-quality sensor readings.
+**ECO-SYS | Water Quality Monitor Project**
 
-## What this project does
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/simoouahbiGHALINOA/eco-water-quality-monitor/blob/main/LICENSE)
+[![Technology: Python](https://img.shields.io/badge/Technology-Python-informational.svg)](https://github.com/simoouahbiGHALINOA/eco-water-quality-monitor)
 
-A Python starter that validates finite pH, turbidity, and conductivity values against caller-specified ranges. It is not a certified instrument or a determination of water safety.
+</div>
 
-## What you will find
+---
 
-- A small, typed domain library implementing the core behavior.
-- A runnable command-line example with no external service dependency.
-- Focused tests for supported behavior and invalid inputs.
-- CI checks and short design/development notes.
+## Overview
 
-## Requirements
+**eco-water-quality-monitor** is the ECO-SYS project for independent software components and developer workflows. It is maintained as
+an independent repository, with its own source, project identity, and release
+history. This README describes this repository specifically; it does not
+replace its project or claim features that are not implemented here.
 
-- Python 3.11 or newer; development checks use Ruff.
+## Project layout
 
-## Run the example
+- src/ - application or library source.
+- public/ - static assets, when used by this project.
+- .github/workflows/ - repository automation and CI.
+- LICENSE - the license terms applying to this repository.
+
+## Development
+
+The primary implementation technology is **Python**.
 
 ```powershell
-python -m pip install -e '.[dev]'
-python -m eco_water_quality_monitor
+python -m pytest
 ```
 
-## Validate changes
+Run the project-specific CI workflow before publishing changes. Add required
+credentials only through the host's secret manager; do not commit secrets.
 
-```powershell
-ruff check .
-python -m unittest discover -s tests -v
-python -m pip wheel --no-deps --no-build-isolation . -w dist
-```
+## ECO-SYS integration
 
-## Boundaries
+This project is maintained as part of the [ECO-SYS ecosystem](https://github.com/simoouahbiGHALINOA/HYPERSCALE-ecosystem).
 
-This repository is a working starter, not a production-ready platform. The README and [architecture notes](docs/architecture.md) describe what is intentionally out of scope. No license is granted by this repository unless one is added separately.
+## License
 
-## Documentation
+This repository's license is documented in [MIT](https://github.com/simoouahbiGHALINOA/eco-water-quality-monitor/blob/main/LICENSE).
+See the [ECO-SYS ecosystem](https://github.com/simoouahbiGHALINOA/HYPERSCALE-ecosystem)
+for related projects and shared tooling.
 
-- [Architecture](docs/architecture.md)
-- [Development](docs/development.md)
+---
+
+<div align="center">
+
+[Repository](https://github.com/simoouahbiGHALINOA/eco-water-quality-monitor) | [README](https://github.com/simoouahbiGHALINOA/eco-water-quality-monitor#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-water-quality-monitor/blob/main/LICENSE)
+
+</div>
