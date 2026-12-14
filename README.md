@@ -75,3 +75,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-water-quality-monitor) | [README](https://github.com/simoouahbiGHALINOA/eco-water-quality-monitor#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-water-quality-monitor/blob/main/LICENSE)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## 🗃️ Water Quality Monitor
+
+**About 📊:** Python range checks for supplied 👁️ water-quality readings | ECO-SYS
+
+📟 **Website:** [https://simoouahbighalinoa.github.io/eco-water-quality-monitor/](https://simoouahbighalinoa.github.io/eco-water-quality-monitor/)
+
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🧁
+
+🦓 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
